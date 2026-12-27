@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="112" fill="#FFF6E6"/>
+<circle cx="118" cy="104" r="34" fill="#F5B93D"/>
+<circle cx="404" cy="120" r="22" fill="#3FA9F5"/>
+<circle cx="392" cy="400" r="30" fill="#2FBFA0"/>
+<circle cx="112" cy="392" r="20" fill="#FF7A59"/>
+<text x="256" y="352" text-anchor="middle" font-family="'Noto Naskh Arabic','Amiri','Times New Roman',serif" font-size="300" font-weight="700" fill="#0F6B4F">ح</text>
+</svg>

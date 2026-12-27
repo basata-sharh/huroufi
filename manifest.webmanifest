@@ -1,0 +1,19 @@
+{
+  "name": "حروفي — حروف وقرآن للصغار",
+  "short_name": "حروفي",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFF6E6",
+  "theme_color": "#0F6B4F",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
